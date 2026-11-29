@@ -7,4 +7,4 @@ with ‎ me, ‎ ask ‎ to ‎ do ‎ trades,
 <p align="center">
 whatever. ‎ i ‎ don't ‎ bite!
 <p align="center">
-links ‎ : ‎ <a href="https://teamsleep.straw.page/">straw</a> ‎ . ‎ <a href="https://nineinchnail.atabook.org/">ata</a> ‎ . ‎ <a href="decomytree.net/t/sN6Ckb">tree</a>
+links ‎ : ‎ <a href="https://teamsleep.straw.page/">straw</a> ‎ . ‎ <a href="https://nineinchnail.atabook.org/">ata</a> ‎ . ‎ <a href="https://decomytree.net/t/sN6Ckb">tree</a>

@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://files.catbox.moe/7upfk7.png">
+<img src="https://files.catbox.moe/ezej7z.png">
 <p align="center">
 feel ‎ free ‎ to ‎ whisper, ‎ sit
 <p align="center">
